@@ -1,0 +1,241 @@
+/* ===== Base Layout ===== */
+.pdf-upload-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 20px;
+  background: #f5f7fa;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  color: #000;
+}
+
+/* ===== Header ===== */
+.pdf-upload-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.pdf-upload-header h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0;
+  color: #000;
+}
+
+.pdf-upload-header p {
+  font-size: 1rem;
+  color: #333;
+  margin-top: 6px;
+}
+
+/* ===== Upload Section ===== */
+.upload-section {
+  width: 100%;
+  max-width: 700px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+  margin-bottom: 40px;
+}
+
+.upload-section h2 {
+  margin-bottom: 16px;
+  font-size: 1.4rem;
+  color: #000;
+}
+
+.upload-label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 500;
+  color: #000;
+}
+
+.output-choice {
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.output-choice label {
+  margin-right: 20px;
+  font-size: 0.95rem;
+}
+
+/* ===== File Input ===== */
+input[type="file"] {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: #000;
+}
+
+/* ===== Upload Message ===== */
+.upload-message {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #000;
+}
+
+/* ===== Flashcard Section ===== */
+.flashcard-section {
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.flashcard-section h2 {
+  margin-bottom: 16px;
+  font-size: 1.4rem;
+  color: #000;
+}
+
+.flashcard {
+  perspective: 1000px;
+  cursor: pointer;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 500px;
+  position: relative;
+}
+
+.flashcard-inner {
+  position: relative;
+  width: 100%;
+  min-height: 220px;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flashcard.flipped .flashcard-inner {
+  transform: rotateY(180deg);
+}
+
+.flashcard-front,
+.flashcard-back {
+  position: absolute;
+  width: 100%;
+  min-height: 220px;
+  backface-visibility: hidden;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 24px 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+  color: #000;
+}
+
+.flashcard-back {
+  transform: rotateY(180deg);
+}
+
+.flashcard-nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-button {
+  padding: 10px 24px;
+  font-size: 14px;
+  background: #0077cc;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.nav-button:hover {
+  background: #005fa3;
+}
+
+.flip-hint {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* ===== Exam Section ===== */
+.exam-section {
+  width: 100%;
+  max-width: 700px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+  margin-bottom: 40px;
+  color: #000;
+}
+
+.exam-section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+  color: #000;
+}
+
+.question-box {
+  margin-top: 20px;
+}
+
+.question-box p {
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+  color: #000;
+}
+
+.option-label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 1rem;
+  color: #000;
+  cursor: pointer;
+}
+
+.option-label input {
+  margin-right: 10px;
+}
+
+/* ===== Results Display ===== */
+.exam-section .results {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.exam-section .results h3 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  color: #000;
+}
+
+.exam-section .results button {
+  margin-top: 10px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .upload-section,
+  .flashcard-section,
+  .exam-section {
+    padding: 24px;
+  }
+
+  .flashcard-front,
+  .flashcard-back {
+    padding: 20px 16px;
+  }
+
+  .nav-button {
+    width: 100%;
+    max-width: 200px;
+  }
+}
