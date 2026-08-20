@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "./PdfUpload.css";; // Reuse your existing styles
+import "./pdfupload.css";; // Reuse your existing styles
 
 export default function PdfUpload() {
   const [outputType, setOutputType] = useState("flashcards");

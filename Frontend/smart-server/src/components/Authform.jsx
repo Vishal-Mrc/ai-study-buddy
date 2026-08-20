@@ -1,6 +1,6 @@
 import { useState } from "react";
 import axios from "axios";
-import "./AuthForm.css";
+import "./Authform.css";
 
 export default function AuthForm({ onAuthSuccess }) {
   const [isLogin, setIsLogin] = useState(true);
